@@ -1,27 +1,16 @@
 {
-  "date_iso": "2026-09-17",
-  "date_human": "Thursday, September 17, 2026",
-  "summary": "12 countries this edition, with the US covered across diplomacy, economy, security, sport and culture rather than one single story. Big items include a Palestinian visa denial at the UN, a $40 trillion debt milestone, Russia sanctions moving through Congress and the Fed's first rate move since 2023. Alongside those sit the men's World Cup, a Solheim Cup finish, a Kenyan athlete's US season and a US rights inquiry into Tanzania.",
+  "date_iso": "2026-09-21",
+  "date_human": "Monday, September 21, 2026",
+  "summary": "11 countries. Xi Jinping's state visit lands on front pages from Paris to Hong Kong, but the world's press is also leading on an ICE shooting in Texas, AI risk to American markets, Great Lakes trade, early midterm voting in Virginia, the Greenland security deal, an F-35 sale to Riyadh, and a soy sauce plant in the Midwest.",
   "countries": [
     {
       "flag": "🇫🇷",
       "name": "France",
       "region": "Western Europe",
       "items": [
-        {
-          "outlet": "France 24",
-          "lean": "funded",
-          "date": "2026-09-17",
-          "title": "US again denies Palestinian leader Abbas visa to attend UN assembly",
-          "url": "https://www.france24.com/en/live-news/20260917-us-again-denies-palestinian-leader-abbas-visa-to-attend-un-assembly"
-        },
-        {
-          "outlet": "France 24",
-          "lean": "funded",
-          "date": "2026-09-16",
-          "title": "US House targets data centers as midterm backlash grows",
-          "url": "https://www.france24.com/en/live-news/20260916-us-house-targets-data-centers-as-midterm-backlash-grows"
-        }
+        {"outlet": "France 24", "lean": "funded", "date": "2026-09-21", "title": "China confirms Xi to visit US this week for Trump talks", "url": "https://www.france24.com/en/live-news/20260921-china-confirms-xi-to-visit-us-this-week-for-trump-talks"},
+        {"outlet": "France 24", "lean": "funded", "date": "2026-09-21", "title": "Officials say man shot, wounded by ICE agent in Texas", "url": "https://www.france24.com/en/live-news/20260921-officials-say-man-shot-wounded-by-ice-agent-in-texas"},
+        {"outlet": "France 24", "lean": "funded", "date": "2026-09-20", "title": "Horror movie 'Resident Evil' tops N. American box office", "url": "https://www.france24.com/en/live-news/20260920-horror-movie-resident-evil-tops-n-american-box-office"}
       ]
     },
     {
@@ -29,203 +18,58 @@
       "name": "Japan",
       "region": "East Asia",
       "items": [
-        {
-          "outlet": "The Japan Times",
-          "lean": "neutral",
-          "date": "2026-09-15",
-          "title": "U.S. backs new Pacific cable as China rivalry reshapes networks",
-          "url": "https://www.japantimes.co.jp/news/2026/09/15/world/us-pacific-cable-china/"
-        },
-        {
-          "outlet": "The Japan Times",
-          "lean": "neutral",
-          "date": "2026-09-17",
-          "title": "Defense Priorities has its Indo-Pacific priorities wrong",
-          "url": "https://www.japantimes.co.jp/commentary/2026/09/17/japan/indo-pacific-defense-priorities/",
-          "note": "Commentary pushing back on a US think tank's Indo-Pacific stance."
-        }
+        {"outlet": "The Japan Times", "lean": "neutral", "date": "2026-09-21", "title": "AI's wobbly house of cards puts markets and U.S. economy at risk", "url": "https://www.japantimes.co.jp/business/2026/09/21/ai-markets-us-economy-risk/"},
+        {"outlet": "The Japan Times", "lean": "neutral", "date": "2026-09-20", "title": "Great Lakes that bind U.S.-Canada trade are imperiled by Trump tariffs", "url": "https://www.japantimes.co.jp/business/2026/09/20/economy/great-lakes-us-canada-trade/"},
+        {"outlet": "The Japan Times", "lean": "neutral", "date": "2026-09-20", "title": "Soy sauce maker Kikkoman opens third U.S. plant", "url": "https://www.japantimes.co.jp/business/2026/09/20/companies/kikkoman-opens-third-us-plant/", "note": "A rare story that treats America as a place to build in rather than a political problem to solve."}
       ]
     },
     {
       "flag": "🇶🇦",
       "name": "Qatar",
-      "region": "Middle East",
+      "region": "Gulf",
       "items": [
-        {
-          "outlet": "Al Jazeera",
-          "lean": "funded",
-          "date": "2026-08-20",
-          "title": "US debt hits $40 trillion: Who does Washington owe and why does it matter?",
-          "url": "https://www.aljazeera.com/economy/2026/8/20/us-debt-hits-40-trillion-who-does-washington-owe-and-why-does-it-matter"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "lean": "funded",
-          "date": "2026-08-16",
-          "title": "Trump threatens to make the Strait of Hormuz a US territory: Can he?",
-          "url": "https://www.aljazeera.com/news/2026/8/16/trump-threatens-to-make-the-strait-of-hormuz-a-us-territory-can-he"
-        }
+        {"outlet": "Al Jazeera", "lean": "funded", "date": "2026-09-18", "title": "Early in-person voting begins in the 2026 US midterm elections in Virginia", "url": "https://www.aljazeera.com/news/2026/9/18/early-in-person-voting-begins-in-the-2026-us-midterm-elections-in-virginia"},
+        {"outlet": "Al Jazeera", "lean": "funded", "date": "2026-08-20", "title": "US debt hits $40 trillion: Who does Washington owe and why does it matter?", "url": "https://www.aljazeera.com/economy/2026/8/20/us-debt-hits-40-trillion-who-does-washington-owe-and-why-does-it-matter"}
       ]
     },
     {
       "flag": "🇷🇺",
       "name": "Russia",
-      "region": "Eastern Europe",
+      "region": "Eurasia",
       "items": [
-        {
-          "outlet": "RT (Russian)",
-          "lean": "state",
-          "title": "US Federal Reserve raises interest rate for the first time since July 2023",
-          "url": "https://russian.rt.com/world/news/1683349-ssha-procentnaya-stavka",
-          "orig": "ФРС США впервые с июля 2023 года повысила процентную ставку"
-        },
-        {
-          "outlet": "RT (Russian)",
-          "lean": "state",
-          "title": "US House of Representatives passes bill on sanctions against Russia",
-          "url": "https://russian.rt.com/world/news/1683402-ssha-rossiya-sankcii-kongress",
-          "orig": "Палата представителей США приняла законопроект о санкциях против России"
-        }
+        {"outlet": "RT (Russian service)", "lean": "state", "title": "WSJ: the US is preparing major sanctions against the ICC", "url": "https://russian.rt.com/world/news/1685168-ssha-krupnye-sankcii-mus", "orig": "WSJ: США готовят крупные санкции против МУС"},
+        {"outlet": "RT (Russian service)", "lean": "state", "title": "Chinese leader Xi Jinping will visit the US on September 23-25", "url": "https://russian.rt.com/world/news/1685160-si-czinpin-vizit-ssha", "orig": "Председатель КНР Си Цзиньпин посетит США 23-25 сентября"},
+        {"outlet": "RT (Russian service)", "lean": "state", "title": "Newsweek: the British town of Piddington wants to ask to join the US", "url": "https://russian.rt.com/world/news/1684961-piddington-ssha-tramp-britaniya", "orig": "Newsweek: британский город Пиддингтон хочет попроситься в состав США", "note": "State media enjoys a light item about annexation, a theme it has covered far less lightly elsewhere."}
       ]
     },
     {
       "flag": "🇨🇳",
-      "name": "China & Hong Kong",
+      "name": "China and Hong Kong",
       "region": "East Asia",
       "items": [
-        {
-          "outlet": "SCMP",
-          "lean": "neutral",
-          "title": "New Trump strategy shifts US focus from China to Latin America, targets mass migration",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3335397/new-trump-strategy-shifts-us-focus-china-latin-america-targets-mass-migration"
-        },
-        {
-          "outlet": "SCMP",
-          "lean": "neutral",
-          "title": "US Institute of Peace renamed after 'greatest dealmaker' Trump",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3335140/us-institute-peace-renamed-after-greatest-dealmaker-trump"
-        }
-      ]
-    },
-    {
-      "flag": "🇲🇽",
-      "name": "Mexico",
-      "region": "Latin America",
-      "items": [
-        {
-          "outlet": "El Universal",
-          "lean": "neutral",
-          "title": "United States closes 2026 World Cup group stage with a loss to Turkey",
-          "url": "https://www.eluniversal.com.mx/deportes/estados-unidos-cierra-la-fase-de-grupos-del-mundial-2026-con-derrota-ante-turquia/",
-          "orig": "Estados Unidos cierra la Fase de Grupos del Mundial 2026 con derrota ante Turquía"
-        },
-        {
-          "outlet": "El Universal",
-          "lean": "neutral",
-          "title": "The antipathy toward the United States",
-          "url": "https://www.eluniversal.com.mx/opinion/jorge-castaneda/la-antipatia-por-estados-unidos/",
-          "orig": "La antipatía por Estados Unidos",
-          "note": "Opinion column on why the US draws resentment abroad."
-        }
-      ]
-    },
-    {
-      "flag": "🇦🇷",
-      "name": "Argentina",
-      "region": "Latin America",
-      "items": [
-        {
-          "outlet": "Buenos Aires Times",
-          "lean": "neutral",
-          "title": "United States targets Venezuela over 'Soles' cartel, but does it exist?",
-          "url": "https://www.batimes.com.ar/news/latin-america/united-states-targets-venezuela-over-soles-cartel-but-does-it-exist.phtml"
-        },
-        {
-          "outlet": "Buenos Aires Times",
-          "lean": "neutral",
-          "title": "Trump fails to loosen China's economic grip on Latin America",
-          "url": "https://www.batimes.com.ar/news/economy/trump-fails-to-loosen-chinas-economic-grip-on-latin-america.phtml"
-        }
-      ]
-    },
-    {
-      "flag": "🇰🇪",
-      "name": "Kenya",
-      "region": "East Africa",
-      "items": [
-        {
-          "outlet": "Daily Nation",
-          "lean": "neutral",
-          "title": "US demands answers from Tanzania on Boniface Mwangi, Agather Atuhaire torture claims",
-          "url": "https://nation.africa/kenya/news/africa/us-demands-answers-from-tanzania-on-boniface-mwangi-agather-atuhaire-torture-claims--5055008"
-        },
-        {
-          "outlet": "Daily Nation",
-          "lean": "neutral",
-          "title": "Dorcas Ewoi: US collegiate games star eyes glory in Budapest",
-          "url": "https://nation.africa/kenya/sports/athletics/dorcas-ewoi-us-collegiate-games-star-eyes-glory-budapest-5592436"
-        }
-      ]
-    },
-    {
-      "flag": "🇺🇦",
-      "name": "Ukraine",
-      "region": "Eastern Europe",
-      "items": [
-        {
-          "outlet": "Kyiv Post",
-          "lean": "neutral",
-          "title": "US Approves $108M HAWK Air Defense Support Package for Ukraine",
-          "url": "https://www.kyivpost.com/post/76626"
-        },
-        {
-          "outlet": "Kyiv Post",
-          "lean": "neutral",
-          "title": "Opinion: When Statecraft Becomes Transaction: Trump, Putin, and the Political Ontology of Ukraine",
-          "url": "https://www.kyivpost.com/opinion/84294"
-        }
+        {"outlet": "South China Morning Post", "lean": "neutral", "title": "Chinese President Xi Jinping will pay state visit to US this week, Beijing confirms", "url": "https://www.scmp.com/news/china/diplomacy/article/3368223/chinese-president-xi-jinping-will-pay-state-visit-us-week-beijing-confirms"},
+        {"outlet": "South China Morning Post", "lean": "neutral", "title": "US prepares sanctions against International Criminal Court: sources", "url": "https://www.scmp.com/news/world/united-states-canada/article/3368180/trump-administration-prepares-sanctions-against-international-criminal-court-sources-say"},
+        {"outlet": "South China Morning Post", "lean": "neutral", "title": "US extradites 18 suspects in 2021 killing of Haitian president", "url": "https://www.scmp.com/news/world/united-states-canada/article/3368182/us-extradites-18-suspects-2021-killing-haitian-president"}
       ]
     },
     {
       "flag": "🇪🇺",
       "name": "European Union",
-      "region": "Western Europe",
+      "region": "Europe",
       "items": [
-        {
-          "outlet": "Euronews",
-          "lean": "neutral",
-          "date": "2026-03-29",
-          "title": "A new way to measure poverty shows the US falling behind Europe",
-          "url": "https://www.euronews.com/business/2026/03/29/a-new-way-to-measure-poverty-shows-the-us-falling-behind-europe"
-        },
-        {
-          "outlet": "Euronews",
-          "lean": "neutral",
-          "date": "2026-02-19",
-          "title": "U2 surprise drop 'songs of defiance', with one honouring Renee Good",
-          "url": "https://www.euronews.com/culture/2026/02/19/days-of-ash-u2-surprise-drop-six-songs-of-defiance-one-in-response-to-ice-shootings",
-          "note": "A track responds to a fatal ICE shooting, linking music coverage to the immigration debate."
-        }
+        {"outlet": "Euronews", "lean": "neutral", "date": "2026-09-21", "title": "US and China to seek 'AI dialogue' to communicate shared concerns", "url": "https://www.euronews.com/2026/09/21/us-and-china-to-seek-ai-dialogue-to-communicate-shared-concerns"},
+        {"outlet": "Euronews", "lean": "neutral", "date": "2026-09-19", "title": "US and Denmark reach deal over Greenland's security", "url": "https://www.euronews.com/2026/09/19/us-and-denmark-reach-deal-over-greenlands-security"},
+        {"outlet": "Euronews", "lean": "neutral", "date": "2026-09-02", "title": "Trump becomes first sitting US president to appear on a coin as Mint releases $1 piece", "url": "https://www.euronews.com/business/2026/09/02/trump-becomes-first-sitting-us-president-to-appear-on-a-coin-as-mint-releases-1-piece"}
       ]
     },
     {
-      "flag": "🇰🇷",
-      "name": "South Korea",
-      "region": "East Asia",
+      "flag": "🇹🇷",
+      "name": "Türkiye",
+      "region": "Eastern Mediterranean",
       "items": [
-        {
-          "outlet": "The Korea Herald",
-          "lean": "neutral",
-          "title": "Team Europe regains Solheim Cup from the United States as Ciganda seals victory",
-          "url": "https://www.koreaherald.com/article/10872237"
-        },
-        {
-          "outlet": "The Korea Herald",
-          "lean": "neutral",
-          "date": "2026-09-17",
-          "title": "S. Korea, US to hold high-level defense talks amid Hormuz deployment consideration",
-          "url": "https://www.koreaherald.com/article/10872355"
-        }
+        {"outlet": "TRT World", "lean": "progov", "title": "US State Department clears $24.3B sale of 48 F-35s to Saudi Arabia", "url": "https://www.trtworld.com/article/65cf2d7b763e"},
+        {"outlet": "TRT World", "lean": "progov", "title": "US denies Palestinian president visa to attend the UN General Assembly for second year", "url": "https://www.trtworld.com/article/e23f77efd7ec"},
+        {"outlet": "TRT World", "lean": "progov", "title": "US, China hail 'very successful' trade and AI talks ahead of Trump-Xi summit", "url": "https://www.trtworld.com/article/0d41a25e027e"}
       ]
     },
     {
@@ -233,20 +77,35 @@
       "name": "South Africa",
       "region": "Southern Africa",
       "items": [
-        {
-          "outlet": "News24",
-          "lean": "neutral",
-          "date": "2026-09-16",
-          "title": "Deep in Trump country: US state Montana targets corporate 'dark money' in elections",
-          "url": "https://www.news24.com/world/deep-in-trump-country-us-state-montana-targets-corporate-dark-money-in-elections-20260916-0630"
-        },
-        {
-          "outlet": "News24",
-          "lean": "neutral",
-          "date": "2026-05-26",
-          "title": "Bok legend Naas Botha lands coaching gig in the United States",
-          "url": "https://www.news24.com/sport/rugby/springboks/bok-legend-naas-botha-lands-coaching-gig-in-the-united-states-20260526-0334"
-        }
+        {"outlet": "News24", "lean": "neutral", "date": "2026-09-19", "title": "Trump says Denmark to give US 'permanent control' over Greenland security", "url": "https://www.news24.com/world/trump-says-denmark-to-give-us-permanent-control-over-greenland-security-20260919-0405"}
+      ]
+    },
+    {
+      "flag": "🇲🇽",
+      "name": "Mexico",
+      "region": "North America",
+      "items": [
+        {"outlet": "El Universal", "lean": "neutral", "title": "United States avoids submitting to the UN human rights review", "url": "https://www.eluniversal.com.mx/mundo/estados-unidos-evita-someterse-al-examen-de-derechos-humanos-de-la-onu/", "orig": "Estados Unidos evita someterse al examen de derechos humanos de la ONU"},
+        {"outlet": "El Universal", "lean": "neutral", "title": "The United States can bar you from entry over this document", "url": "https://www.eluniversal.com.mx/destinos/estados-unidos-puede-prohibirte-el-ingreso-con-este-documento/", "orig": "Estados Unidos puede prohibirte el ingreso con este documento", "note": "Service journalism for readers who cross the border regularly, which is its own kind of coverage of America."}
+      ]
+    },
+    {
+      "flag": "🇰🇷",
+      "name": "South Korea",
+      "region": "East Asia",
+      "items": [
+        {"outlet": "The Korea Herald", "lean": "neutral", "title": "S. Korea, US, Japan FMs set for talks in New York on economic, security ties", "url": "https://www.koreaherald.com/article/10881168"},
+        {"outlet": "The Korea Herald", "lean": "neutral", "title": "Lee says $350 billion US investment plan delayed over unresolved terms", "url": "https://www.koreaherald.com/article/10878652"},
+        {"outlet": "The Korea Herald", "lean": "neutral", "title": "US warns of rapid escalation in Middle East war", "url": "https://www.koreaherald.com/article/10880653"}
+      ]
+    },
+    {
+      "flag": "🇦🇷",
+      "name": "Argentina",
+      "region": "South America",
+      "items": [
+        {"outlet": "Buenos Aires Times", "lean": "neutral", "title": "Argentina votes against UN resolution on transatlantic slave trade", "url": "https://www.batimes.com.ar/news/world/argentina-votes-against-un-resolution-on-transatlantic-slave-trade.phtml", "note": "Buenos Aires notes that its government joined only the US and Israel in opposing the measure."},
+        {"outlet": "Buenos Aires Times", "lean": "neutral", "title": "US confirms its neutrality on Malvinas after reported Pentagon memo", "url": "https://www.batimes.com.ar/news/world/united-states-confirms-its-neutrality-on-malvinas-after-reported-pentagon-memo.phtml"}
       ]
     }
   ]

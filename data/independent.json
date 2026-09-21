@@ -1,6 +1,6 @@
 {
-  "date_iso": "2026-09-17",
-  "date_human": "Thursday, September 17, 2026",
+  "date_iso": "2026-09-21",
+  "date_human": "Monday, September 21, 2026",
   "summary": "Independent journalism on America",
   "countries": [
     {
@@ -8,18 +8,8 @@
       "name": "Investigative & nonprofit",
       "region": "Follow-the-money reporting",
       "items": [
-        {
-          "outlet": "ProPublica",
-          "lean": "invest",
-          "title": "These Judges Take Months to Decide If Immigrants Have Been Unlawfully Detained",
-          "url": "https://www.propublica.org/article/ice-detention-judges-habeas-petitions"
-        },
-        {
-          "outlet": "ProPublica",
-          "lean": "invest",
-          "title": "White House Proposal Could Gut Climate Modeling the World Depends On",
-          "url": "https://propublica.org/article/trump-noaa-budget-cuts-climate-change-modeling-princeton-gfdl"
-        }
+        {"outlet": "ProPublica", "lean": "invest", "title": "We Found That More Than 170 U.S. Citizens Have Been Held by Immigration Agents. They've Been Kicked, Dragged and Detained for Days.", "url": "https://www.propublica.org/article/immigration-dhs-american-citizens-arrested-detained-against-will"},
+        {"outlet": "ProPublica", "lean": "invest", "title": "Joint Congressional Investigation Launched in Response to ProPublica's Revelations on Detained Americans", "url": "https://www.propublica.org/article/immigration-ice-americans-detained-joint-congressional-investigation"}
       ]
     },
     {
@@ -27,26 +17,9 @@
       "name": "Independent left (U.S.)",
       "region": "Adversarial, progressive",
       "items": [
-        {
-          "outlet": "The Intercept",
-          "lean": "left",
-          "date": "2026-09-02",
-          "title": "The U.S. Has Killed 227 Civilians in Boat Strikes During \"A Year of Murders\"",
-          "url": "https://theintercept.com/2026/09/02/military-boat-strikes-killings-year/"
-        },
-        {
-          "outlet": "openDemocracy (UK)",
-          "lean": "left",
-          "title": "Is American democracy on the brink of collapse?",
-          "url": "https://www.opendemocracy.net/en/is-american-democracy-on-the-brink-of-collapse/"
-        },
-        {
-          "outlet": "Jacobin",
-          "lean": "left",
-          "date": "2026-06",
-          "title": "How to Democratize the United States",
-          "url": "https://jacobin.com/2026/06/authoritarianism-democratization-constitution-elites-state"
-        }
+        {"outlet": "The Intercept", "lean": "left", "date": "2026-09-02", "title": "The U.S. Has Killed 227 Civilians in Boat Strikes During \"A Year of Murders\"", "url": "https://theintercept.com/2026/09/02/military-boat-strikes-killings-year/"},
+        {"outlet": "The Intercept", "lean": "left", "date": "2026-07-20", "title": "U.S. Official: Iran Attacks Injured \"Far More\" Troops Than Pentagon Admits", "url": "https://theintercept.com/2026/07/20/united-states-iran-war-casualties-cover-up-pentagon/"},
+        {"outlet": "openDemocracy (UK)", "lean": "left", "title": "Is American democracy on the brink of collapse?", "url": "https://www.opendemocracy.net/en/is-american-democracy-on-the-brink-of-collapse/"}
       ]
     },
     {
@@ -54,26 +27,10 @@
       "name": "Independent right & heterodox",
       "region": "Libertarian, conservative, contrarian",
       "items": [
-        {
-          "outlet": "Reason",
-          "lean": "libert",
-          "date": "2026-09-16",
-          "title": "A federal judge enjoins DHS from threatening to prosecute a critic for constitutionally protected speech",
-          "url": "https://reason.com/2026/09/16/a-federal-judge-enjoins-dhs-from-threatening-to-prosecute-a-critic-for-constitutionally-protected-speech/"
-        },
-        {
-          "outlet": "The Dispatch",
-          "lean": "cright",
-          "title": "Our Best Stuff on Crossing the $40 Trillion Debt Threshold",
-          "url": "https://thedispatch.com/newsletter/weekly/national-debt-interest-rates-entitlement-reform/"
-        },
-        {
-          "outlet": "UnHerd (UK)",
-          "lean": "hetero",
-          "date": "2026-09",
-          "title": "America is still fighting the wrong war",
-          "url": "https://unherd.com/2026/09/america-is-still-fighting-the-wrong-war/"
-        }
+        {"outlet": "Reason", "lean": "libert", "date": "2026-09-18", "title": "No, cutting off trade with Europe would not make America wealthier", "url": "https://reason.com/2026/09/18/no-cutting-off-trade-with-europe-would-not-make-america-wealthier/"},
+        {"outlet": "Reason", "lean": "libert", "date": "2026-08-19", "title": "Can America survive its political divide?", "url": "https://reason.com/podcast/2026/08/19/can-america-survive-its-political-divide/"},
+        {"outlet": "The Dispatch", "lean": "cright", "title": "Is America Now an Imperial Populist Oligarchy?", "url": "https://thedispatch.com/article/constitution-republic-oligarchy-populism-imperialism/", "note": "A conservative case that the problem is structural rather than personal."},
+        {"outlet": "UnHerd (UK)", "lean": "hetero", "date": "2026-09", "title": "America is still fighting the wrong war", "url": "https://unherd.com/2026/09/america-is-still-fighting-the-wrong-war/"}
       ]
     },
     {
@@ -81,33 +38,10 @@
       "name": "Reporting in exile",
       "region": "Diaspora newsrooms covering home, and its US dealings, from abroad",
       "items": [
-        {
-          "outlet": "Meduza (Russia, in exile)",
-          "lean": "exile",
-          "date": "2026-09-16",
-          "title": "US uncovers group plotting assassinations of Russian dissidents in Washington and Vilnius",
-          "url": "https://meduza.io/feature/2026/09/16/ssha-raskryli-gruppirovku-kotoraya-gotovila-pokusheniya-na-rossiyskih-dissidentov-v-vashingtone-i-vilnyuse",
-          "orig": "США раскрыли группировку, которая готовила покушения на российских «диссидентов» в Вашингтоне и Вильнюсе"
-        },
-        {
-          "outlet": "IranWire (Iran, in exile)",
-          "lean": "exile",
-          "title": "U.S. Sanctions Russia's VTB Bank for Assisting Iran",
-          "url": "https://iranwire.com/en/news/157615-us-sanctions-russias-vtb-bank-for-assisting-iran/"
-        },
-        {
-          "outlet": "Hong Kong Free Press",
-          "lean": "exile",
-          "date": "2026-04-29",
-          "title": "US leads new call condemning China's actions in Panama Canal dispute",
-          "url": "https://hongkongfp.com/2026/04/29/us-leads-new-call-condemning-chinas-actions-in-panama-canal-dispute/"
-        },
-        {
-          "outlet": "The Kyiv Independent (Ukraine)",
-          "lean": "exile",
-          "title": "Hegseth says US will 'find a way' to help Ukraine after Zelensky's plea for air defense missiles",
-          "url": "https://kyivindependent.com/hegseth-letter/"
-        }
+        {"outlet": "Meduza (Russia, in exile)", "lean": "exile", "date": "2026-09-19", "title": "The US and Denmark announce an agreement on Greenland", "url": "https://meduza.io/news/2026/09/19/ssha-i-daniya-ob-yavili-o-soglashenii-po-grenlandii", "orig": "США и Дания объявили о соглашении по Гренландии"},
+        {"outlet": "Meduza (Russia, in exile)", "lean": "exile", "date": "2026-09-19", "title": "The US State Department approves a $2.7 billion air defence sale to Ukraine", "url": "https://meduza.io/news/2026/09/19/gosdep-ssha-odobril-prodazhu-ukraine-sredstv-pvo-na-2-7-milliarda-dollarov", "orig": "Госдеп США одобрил продажу Украине средств ПВО на 2,7 миллиарда долларов"},
+        {"outlet": "IranWire (Iran, in exile)", "lean": "exile", "title": "U.S. Approves Visas for Iranian UN Delegation", "url": "https://iranwire.com/en/news/157761-us-approves-visas-for-iranian-un-delegation/"},
+        {"outlet": "Hong Kong Free Press", "lean": "exile", "date": "2026-09-21", "title": "China confirms Xi to visit US this week for Trump talks", "url": "https://hongkongfp.com/2026/09/21/china-confirms-xi-to-visit-us-this-week-for-trump-talks/"}
       ]
     },
     {
@@ -115,30 +49,10 @@
       "name": "International independent & analysis",
       "region": "Reader-funded, outside the US",
       "items": [
-        {
-          "outlet": "Middle East Eye",
-          "lean": "indie",
-          "title": "US withdrawal from 66 international organisations reasserts America First policy",
-          "url": "https://www.middleeasteye.net/news/us-decision-abandon-66-international-organisations-reasserts-america-first-policy"
-        },
-        {
-          "outlet": "The Wire (India)",
-          "lean": "indie",
-          "title": "Trump imposes double-digit tariffs on dozens of countries as his 10% levies are set to expire",
-          "url": "https://m.thewire.in/article/trade/trump-imposes-double-digit-tariffs-on-dozens-of-countries-as-his-10-levies-are-set-to-expire-today"
-        },
-        {
-          "outlet": "The Conversation",
-          "lean": "analysis",
-          "title": "The United States' human rights practices are taking a nosedive",
-          "url": "https://theconversation.com/the-united-states-human-rights-practices-are-taking-a-nosedive-286538"
-        },
-        {
-          "outlet": "Rappler (Philippines)",
-          "lean": "indie",
-          "title": "US lawmakers to Trump: Do more for Philippines in South China Sea",
-          "url": "https://www.rappler.com/philippines/united-states-democratic-lawmakers-trump-support-manila-south-china-sea/"
-        }
+        {"outlet": "Middle East Eye", "lean": "indie", "title": "UN investigators find 'reasonable grounds' US committed war crimes in Iran", "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-investigators-find-reasonable-grounds-us-committed-war-crimes-iran"},
+        {"outlet": "Middle East Eye", "lean": "indie", "title": "EU presses Washington to reverse visa ban on Palestinian UN delegation", "url": "https://www.middleeasteye.net/news/eu-presses-washington-reverse-visa-ban-palestinian-un-delegation"},
+        {"outlet": "Rappler (Philippines)", "lean": "indie", "title": "US lawmakers to Trump: Do more for Philippines in South China Sea", "url": "https://www.rappler.com/philippines/united-states-democratic-lawmakers-trump-support-manila-south-china-sea/"},
+        {"outlet": "Coda Story", "lean": "indie", "title": "Anxieties about crime are undoing the gains of the anti-surveillance movement in cities across the United States", "url": "https://www.codastory.com/surveillance-and-control/us-city-surveillance/"}
       ]
     }
   ]
